@@ -23,8 +23,8 @@
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   &nbsp;
-  <a href="https://raosami.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-raosami.vercel.app-FFD700?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
+  <a href="https://muhammadsamiullah.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-muhammadsamiullah.vercel.app-FFD700?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
   </a>
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=raosami&style=for-the-badge&color=FFD700&label=PROFILE+VIEWS" alt="Profile Views"/>
@@ -120,20 +120,33 @@
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/raosami?tab=repositories">
+  <a href="https://muhammadsamiullah.vercel.app/projects/industrial-intelligence-platform/" target="_blank">
+    <img src="https://img.shields.io/badge/Industrial%20Intelligence-Computer%20Vision-9B59B6?style=for-the-badge&logo=opencv&logoColor=white" alt="Industrial Intelligence Platform"/>
+  </a>&nbsp;
+  <a href="https://muhammadsamiullah.vercel.app/projects/sheshield-iot-safety-system/" target="_blank">
     <img src="https://img.shields.io/badge/SheShield-Women%20Safety%20IoT-E74C3C?style=for-the-badge&logo=google-home&logoColor=white" alt="SheShield"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/raosami?tab=repositories">
+  </a>&nbsp;
+  <a href="https://muhammadsamiullah.vercel.app/projects/stridesense-assistive-navigation/" target="_blank">
     <img src="https://img.shields.io/badge/StrideSense-IoT%20Assistive%20Nav-E67E22?style=for-the-badge&logo=python&logoColor=white" alt="StrideSense"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/raosami?tab=repositories">
-    <img src="https://img.shields.io/badge/Twitter%20Scraper-RAG%20System-3498DB?style=for-the-badge&logo=selenium&logoColor=white" alt="Twitter Scraper RAG"/>
   </a>
 </p>
 
-<p align="center"><a href="https://github.com/raosami?tab=repositories"><strong>View All Repositories →</strong></a></p>
+<p align="center">
+  <a href="https://muhammadsamiullah.vercel.app/projects/twitter-scraping-rag-system/" target="_blank">
+    <img src="https://img.shields.io/badge/Twitter%20Scraper-RAG%20System-3498DB?style=for-the-badge&logo=selenium&logoColor=white" alt="Twitter Scraping and RAG System"/>
+  </a>&nbsp;
+  <a href="https://muhammadsamiullah.vercel.app/projects/skydrop-delivery-drone/" target="_blank">
+    <img src="https://img.shields.io/badge/SkyDrop-Medical%20Delivery%20Drone-1ABC9C?style=for-the-badge&logo=dronedeploy&logoColor=white" alt="SkyDrop"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://muhammadsamiullah.vercel.app/"><strong>Read the full case studies →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://muhammadsamiullah.vercel.app/about/">About me</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/raosami?tab=repositories">All repositories</a>
+</p>
 
 ---
 
